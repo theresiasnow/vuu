@@ -24,7 +24,7 @@ package = true
 
 [dependency-groups]
 dev = [
-    "commitizen>=4.16.2",
+    "commitizen>=4.16.5",
     {include-group = "test"},
     {include-group = "lint"},
 ]
